@@ -51,7 +51,7 @@ def test_configuration():
     config = LLMConfig(api_key="mock_key")
 
     assert config.is_configured is True
-    assert config.model == "gemini-2.5-flash"
+    assert config.model == "gemini-3.5-flash-lite"
 
 
 def test_secret_not_in_repr():
@@ -114,7 +114,7 @@ def test_correct_model():
         client.chat.completions.create.call_args.kwargs
     )
 
-    assert arguments["model"] == "gemini-2.5-flash"
+    assert arguments["model"] == "gemini-3.5-flash-lite"
 
 
 def test_empty_messages():

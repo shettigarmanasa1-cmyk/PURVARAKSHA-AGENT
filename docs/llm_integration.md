@@ -10,7 +10,7 @@ Google Gemini API.
 
 The service uses Gemini's OpenAI-compatible endpoint.
 
-Initial model: gemini-2.5-flash.
+Initial model: gemini-3.5-flash-lite.
 
 ## Configuration
 
