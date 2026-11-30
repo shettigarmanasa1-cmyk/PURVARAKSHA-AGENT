@@ -15,7 +15,7 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 class LLMConfig:
 
     api_key: str = field(repr=False)
-    model: str = "gemini-2.5-flash"
+    model: str = "gemini-3.5-flash-lite"
     timeout_seconds: float = 60.0
 
     def __post_init__(self):
@@ -52,7 +52,7 @@ class LLMConfig:
 
             model=os.getenv(
                 "GEMINI_MODEL",
-                "gemini-2.5-flash",
+                "gemini-3.5-flash-lite",
             ).strip(),
 
             timeout_seconds=float(
