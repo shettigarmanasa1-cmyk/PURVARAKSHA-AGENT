@@ -1,0 +1,5 @@
+﻿"""Member 3 analytical configuration."""
+
+MIN_SAMPLE_SIZE = 30
+CONFIDENCE_Z = 1.959963984540054
+MAX_RESULT_ROWS = 100
