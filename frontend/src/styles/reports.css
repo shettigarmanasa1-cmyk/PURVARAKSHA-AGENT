@@ -1,0 +1,418 @@
+﻿.reports-page {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 0;
+}
+
+.report-export-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  padding: 18px;
+}
+
+.report-export-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  padding: 17px;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  background: var(--surface);
+  color: var(--text);
+}
+
+.report-export-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.report-export-top > span {
+  color: var(--accent);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 5px 8px;
+  font-size: 10px;
+  font-weight: 650;
+}
+
+.report-export-card h3 {
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.report-export-card p {
+  flex: 1;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.report-export-card button {
+  justify-content: center;
+  width: 100%;
+}
+
+.report-export-card button:disabled {
+  opacity: .45;
+  cursor: not-allowed;
+}
+
+.report-success,
+.report-error {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 18px 18px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.report-success {
+  color: var(--accent);
+  background: #34d39912;
+}
+
+.report-error {
+  color: #f87171;
+  background: #ef444412;
+}
+
+.report-document {
+  padding: 24px;
+  color: var(--text);
+}
+
+.report-document-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--border);
+}
+
+.report-document-header h2 {
+  font-size: 25px;
+  font-weight: 750;
+  margin: 10px 0;
+}
+
+.report-document-header p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.report-document-header svg {
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.report-metadata {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.report-metadata span {
+  display: block;
+  font-size: 11px;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.report-metadata strong {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.report-section {
+  padding: 23px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.report-section > h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 16px;
+}
+
+.report-stat-grid,
+.report-resistance-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 11px;
+}
+
+.report-risk-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 11px;
+}
+
+.report-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 15px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface);
+}
+
+.report-stat span,
+.report-stat small {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.report-stat strong {
+  font-size: 23px;
+  font-weight: 700;
+  color: var(--accent);
+  overflow-wrap: anywhere;
+}
+
+.report-stat.resistant strong,
+.report-stat.critical strong {
+  color: #f87171;
+}
+
+.report-stat.susceptible strong,
+.report-stat.low strong {
+  color: #34d399;
+}
+
+.report-stat.intermediate strong,
+.report-stat.moderate strong {
+  color: #eab308;
+}
+
+.report-stat.high strong {
+  color: #fb923c;
+}
+
+.report-stat.insufficient-evidence strong {
+  color: var(--muted);
+}
+
+.report-note {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+  margin-top: 14px;
+}
+
+.report-limitations {
+  list-style: disc;
+  padding-left: 20px;
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 2;
+}
+
+.report-document-footer {
+  padding-top: 20px;
+  font-size: 10px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.reports-page button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+:root[data-theme="light"] .report-stat.critical strong,
+:root[data-theme="light"] .report-stat.resistant strong {
+  color: #b91c1c;
+}
+
+:root[data-theme="light"] .report-stat.low strong,
+:root[data-theme="light"] .report-stat.susceptible strong {
+  color: #047857;
+}
+
+:root[data-theme="light"] .report-stat.moderate strong,
+:root[data-theme="light"] .report-stat.intermediate strong {
+  color: #a16207;
+}
+
+:root[data-theme="light"] .report-stat.high strong {
+  color: #c2410c;
+}
+
+@media (max-width: 1100px) {
+  .report-export-grid,
+  .report-risk-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .report-export-grid,
+  .report-stat-grid,
+  .report-resistance-grid,
+  .report-risk-grid,
+  .report-metadata {
+    grid-template-columns: 1fr;
+  }
+
+  .report-document {
+    padding: 15px;
+  }
+
+  .report-document-header h2 {
+    font-size: 20px;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 15mm;
+  }
+
+  body:has(#surveillance-report),
+  body:has(#surveillance-report) #root {
+    background: white !important;
+    color: black !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  body:has(#surveillance-report)
+    *:not(:has(#surveillance-report))
+    :not(#surveillance-report):not(#surveillance-report *) {
+    visibility: hidden;
+  }
+
+  body:has(#surveillance-report)
+    *:has(#surveillance-report) {
+    display: block !important;
+    position: static !important;
+    transform: none !important;
+    width: auto !important;
+    max-width: none !important;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  body:has(#surveillance-report)
+    *:has(#surveillance-report)
+    > :not(:has(#surveillance-report))
+    :not(#surveillance-report) {
+    display: none !important;
+  }
+
+  body:has(#surveillance-report)
+    *:has(#surveillance-report)
+    > :not(:has(#surveillance-report)):not(#surveillance-report) {
+    display: none !important;
+  }
+
+  .report-no-print {
+    display: none !important;
+  }
+
+  #surveillance-report {
+    --text: #111827;
+    --muted: #374151;
+    --accent: #065f46;
+    --border: #d1d5db;
+    --surface: #ffffff;
+    --card: #ffffff;
+
+    display: block !important;
+    visibility: visible !important;
+    background: white !important;
+    color: #111827 !important;
+    box-shadow: none !important;
+    border: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+  }
+
+  #surveillance-report * {
+    visibility: visible !important;
+    box-shadow: none !important;
+  }
+
+  #surveillance-report .report-stat {
+    background: white !important;
+    break-inside: avoid;
+  }
+
+  #surveillance-report .report-section {
+    padding: 14px 0;
+  }
+
+  #surveillance-report .report-section > h3 {
+    break-after: avoid;
+  }
+
+  #surveillance-report .report-document-header,
+  #surveillance-report .report-metadata {
+    break-inside: avoid;
+  }
+
+  #surveillance-report .report-stat strong {
+    color: #111827 !important;
+  }
+
+  #surveillance-report .dataset-table-scroll {
+    overflow: visible !important;
+  }
+
+  #surveillance-report table {
+    width: 100% !important;
+    min-width: 0 !important;
+    border-collapse: collapse;
+    font-size: 9px;
+  }
+
+  #surveillance-report th,
+  #surveillance-report td {
+    background: white !important;
+    color: black !important;
+    padding: 6px !important;
+    border: 1px solid #d1d5db !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+  }
+
+  #surveillance-report thead {
+    display: table-header-group;
+  }
+
+  #surveillance-report tr {
+    break-inside: avoid;
+  }
+
+  #surveillance-report .report-stat-grid,
+  #surveillance-report .report-resistance-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  #surveillance-report .report-risk-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  #surveillance-report .report-metadata {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

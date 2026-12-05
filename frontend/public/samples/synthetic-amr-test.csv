@@ -1,0 +1,11 @@
+﻿Pathogen,Antibiotic,Year,Specimen,AST,DataSource
+Escherichia coli,Ciprofloxacin,2024,Blood,R,Synthetic
+Escherichia coli,Ciprofloxacin,2024,Blood,S,Synthetic
+Klebsiella pneumoniae,Meropenem,2024,Urine,R,Synthetic
+Acinetobacter spp.,Amikacin,2024,Blood,I,Synthetic
+Escherichia coli,Amikacin,2024,Urine,S,Synthetic
+Klebsiella pneumoniae,Meropenem,2024,Urine,R,Synthetic
+Acinetobacter spp.,Amikacin,2024,Blood,,Synthetic
+Escherichia coli,Ciprofloxacin,2023,Blood,R,Synthetic
+Klebsiella pneumoniae,Meropenem,2023,Blood,S,Synthetic
+Acinetobacter spp.,Amikacin,2023,Urine,R,Synthetic
