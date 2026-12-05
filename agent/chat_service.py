@@ -1,10 +1,11 @@
-﻿"""Natural-language AMR chatbot service."""
+"""Natural-language AMR chatbot service."""
 
 from agent.answer_builder import (
     build_readable_answer,
 )
 
 from agent.core import PurvarakshaAgent
+from agent.member1_discovery_service import Member1DiscoveryService
 
 from agent.llm_service import (
     LLMService,
@@ -52,6 +53,7 @@ class ChatService:
 
         self.agent = agent
         self.llm = llm_service
+        self.discovery = Member1DiscoveryService(llm_service)
 
     def answer(
         self,
@@ -99,6 +101,9 @@ class ChatService:
                 ),
                 dataset_id=request.dataset_id,
             )
+
+        if category == "data_discovery":
+            return self.discovery.answer(request)
 
         if category == "general_amr":
 
