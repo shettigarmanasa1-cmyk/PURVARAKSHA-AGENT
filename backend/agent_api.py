@@ -14,6 +14,7 @@ from agent.data_repository import DatasetRepository
 from agent.final_service import FinalAgentService
 from agent.fallback_service import FallbackService
 from agent.llm_service import LLMService
+from agent.member1_adapter import Member1Adapter
 from agent.reference_analytics import build_reference_handlers
 from agent.schemas import AgentRequest, AgentResponse
 
@@ -149,6 +150,14 @@ def create_app(
         result["connected_analytical_tools"] = sorted(
             handlers.keys()
         )
+
+        result["connected_data_discovery_tools"] = sorted(
+            tool["name"]
+            for tool in Member1Adapter().list_tools()
+        )
+
+        result["data_discovery_read_only"] = True
+        result["data_discovery_requires_dataset"] = False
 
         result["prototype"] = True
 
