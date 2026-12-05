@@ -465,3 +465,111 @@ Combined technical integration verification completed.
 Real-data scientific validation and full application
 integration remain pending.
 
+
+---
+
+## Day 6 - Real-World Performance Evaluation
+
+- Eight actual research datasets inspected.
+- Research inventory: 8506 records.
+- No synthetic observations used in research evaluation.
+- Resistance calculation agreement evaluated.
+- Annual forecasting evaluated using chronological holdout testing.
+- Linear regression compared with persistence.
+- Exploratory performance reports generated locally.
+- Existing project regression tests passed.
+
+### Evaluation Status
+
+Research-level exploratory evaluation only.
+
+Independent source authorization, scientific comparability,
+production approval and end-to-end real-data agent validation
+remain pending.
+
+Raw datasets and detailed research reports remain local
+and excluded from Git.
+
+
+---
+
+## Day 7 - Expanded Real-World Evaluation
+
+### Completed Work
+
+- Added a separate evidence-specific research analytics module.
+- Added reproducible real-data evaluation entry point.
+- Evaluated a separate short-history annual forecasting cohort.
+- Compared persistence, historical mean, linear regression
+  and damped trend.
+- Used chronological model selection and final-year holdout.
+- Preserved the existing seven-period forecasting requirement.
+- Added resistance calculation agreement verification.
+- Added descriptive AST, MIC, zone and surveillance inventories.
+- Generated local real-world performance reports and graphs.
+- Added automated research analytics tests.
+- Passed existing project regression tests.
+
+### Research Scope
+
+- Eight actual research datasets inspected.
+- Total research inventory: 8506.
+- No synthetic observations used in real-data evaluation.
+- No artificial monthly observations generated.
+- No missing AST counts manufactured.
+
+### Remaining Restrictions
+
+Scientific comparability and independent source authorization
+remain unverified.
+
+Short-history forecasting is exploratory and does not replace
+the existing analytical contract.
+
+Live agent registration and end-to-end real-data validation
+require further team review.
+
+Raw datasets and detailed numerical reports remain local.
+
+
+---
+
+## Day 8 - Final Real-World Research Evaluation
+
+### Completed Work
+
+- Verified research dataset file integrity.
+- Reanalysed the existing 35 real-world annual holdouts.
+- Added WAPE, SMAPE and signed prediction bias.
+- Investigated near-zero resistance and large errors.
+- Compared forecasting models against persistence.
+- Preserved all original evaluation observations.
+- Created a read-only local research evidence interface.
+- Verified four research evidence operations.
+- Added automated tests and passed regression testing.
+- Generated final performance reports and graphs.
+
+### Evaluation Scope
+
+- Eight actual research datasets.
+- Research inventory of 8506 records.
+- No synthetic observations used in performance evaluation.
+- No new independent holdout observations added on Day 8.
+- No model promoted using the existing holdout results.
+- No patient-level clinical predictions.
+
+### Remaining Team Dependencies
+
+- Independent source authorization.
+- Scientific and microbiological review.
+- Additional compatible external validation data.
+- Independently validated risk and anomaly reference labels.
+- Member 2 live agent registration and verification.
+- Member 4 frontend integration.
+
+The local research interface is prepared for team review.
+It is not a public endpoint or an approved clinical interface.
+
+Raw research datasets and detailed numerical reports remain
+local and excluded from Git.
+
