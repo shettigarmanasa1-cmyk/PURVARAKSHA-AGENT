@@ -1,4 +1,4 @@
-﻿import {
+import {
   getBackendHealth,
   getBackendDatasets,
   sendAgentQuestion,
@@ -74,10 +74,10 @@ function AgentWorkspace({ dataset, quality }) {
 
   const [input, setInput] = useState("");
   const [copied, setCopied] = useState(null);
-  const [mode, setMode] = useState("local");
+  const [mode, setMode] = useState(dataset?.backendDatasetId ? "backend" : "local");
   const [backendHealth, setBackendHealth] = useState(null);
   const [backendDatasets, setBackendDatasets] = useState([]);
-  const [backendDatasetId, setBackendDatasetId] = useState("");
+  const [backendDatasetId, setBackendDatasetId] = useState(dataset?.backendDatasetId || "");
   const [connectionState, setConnectionState] = useState("checking");
   const [busy, setBusy] = useState(false);
   const busyRef = useRef(false);

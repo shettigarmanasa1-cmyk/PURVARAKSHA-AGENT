@@ -1,4 +1,5 @@
-﻿import { useMemo, useState } from "react";
+import ConnectedAnalytics from "./ConnectedAnalytics";
+import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 
 import {
@@ -35,13 +36,23 @@ import {
 
 export default function Forecasting() {
   const { dataset } = useDataset();
+  if (dataset?.backendDatasetId) {
+    return <ConnectedAnalytics dataset={dataset} mode="forecast" />;
+  }
 
-  return (
+
+
+
+  return (<>
+{(
     <ForecastWorkspace
       key={dataset?.uploadedAt || "empty"}
       dataset={dataset}
     />
-  );
+  )}
+
+
+</>);
 }
 
 function ForecastWorkspace({ dataset }) {

@@ -1,4 +1,5 @@
-﻿import { useMemo, useState } from "react";
+import ConnectedAnalytics from "./ConnectedAnalytics";
+import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 
 import {
@@ -45,13 +46,23 @@ function levelClass(level) {
 
 export default function EarlyWarnings() {
   const { dataset } = useDataset();
+  if (dataset?.backendDatasetId) {
+    return <ConnectedAnalytics dataset={dataset} mode="risk" />;
+  }
 
-  return (
+
+
+
+  return (<>
+{(
     <WarningWorkspace
       key={dataset?.uploadedAt || "empty"}
       dataset={dataset}
     />
-  );
+  )}
+
+
+</>);
 }
 
 function WarningWorkspace({ dataset }) {
