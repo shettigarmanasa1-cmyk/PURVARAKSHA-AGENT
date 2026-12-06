@@ -1,4 +1,5 @@
-﻿import { useMemo, useState } from "react";
+import ConnectedAnalytics from "./ConnectedAnalytics";
+import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 
 import {
@@ -46,6 +47,12 @@ const FILTER_FIELDS = [
 
 export default function ResistanceAnalytics() {
   const { dataset } = useDataset();
+  if (dataset?.backendDatasetId) {
+    return <ConnectedAnalytics dataset={dataset} mode="resistance" />;
+  }
+
+
+
 
   return (
     <AnalyticsWorkspace
@@ -1024,6 +1031,8 @@ function AnalyticsWorkspace({ dataset }) {
 
       )}
 
-    </section>
+
+
+</section>
   );
 }

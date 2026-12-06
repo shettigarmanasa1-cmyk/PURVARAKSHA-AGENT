@@ -1,0 +1,9 @@
+period,bacteria,antibiotic,location,tested_count,resistant_count,intermediate_count,susceptible_count,ast_standard
+2026-01-01,Escherichia coli,Ciprofloxacin,Synthetic Demo Region,100,20,5,75,CLSI
+2026-02-01,Escherichia coli,Ciprofloxacin,Synthetic Demo Region,100,21,5,74,CLSI
+2026-03-01,Escherichia coli,Ciprofloxacin,Synthetic Demo Region,100,19,5,76,CLSI
+2026-04-01,Escherichia coli,Ciprofloxacin,Synthetic Demo Region,100,20,5,75,CLSI
+2026-05-01,Escherichia coli,Ciprofloxacin,Synthetic Demo Region,100,22,5,73,CLSI
+2026-06-01,Escherichia coli,Ciprofloxacin,Synthetic Demo Region,100,23,5,72,CLSI
+2026-07-01,Escherichia coli,Ciprofloxacin,Synthetic Demo Region,100,25,5,70,CLSI
+2026-08-01,Escherichia coli,Ciprofloxacin,Synthetic Demo Region,100,60,5,35,CLSI

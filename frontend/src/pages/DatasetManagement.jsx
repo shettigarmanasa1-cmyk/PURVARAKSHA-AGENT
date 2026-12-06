@@ -1,4 +1,7 @@
-﻿import { useRef, useState } from "react";
+import ResearchEvidence from "./ResearchEvidence";
+import BackendResults from "./BackendResults";
+import { connectDataset } from "../services/platformService";
+import { useRef, useState } from "react";
 
 import {
   Database,
@@ -60,12 +63,18 @@ export default function DatasetManagement() {
       const parsed = await readDataset(file);
       const assessment = assessDataset(parsed);
 
+      let backendMessage = "";
+      try {
+        const result = await connectDataset(parsed);
+        parsed.backendDatasetId = result.dataset_id;
+        backendMessage = " Backend dataset registered successfully.";
+      } catch (backendError) {
+        backendMessage = " Local preview only: " + backendError.message;
+      }
+
       saveDataset(parsed, assessment);
       setPage(1);
-
-      setSuccess(
-        "Dataset loaded successfully. Preliminary checks completed."
-      );
+      setSuccess("Dataset loaded." + backendMessage);
     } catch (err) {
       setError(
         err.message || "Unable to process dataset."
@@ -723,19 +732,21 @@ export default function DatasetManagement() {
           <h3>Data engineering integration</h3>
 
           <p>
-            AMR standardization, source verification,
-            AST interpretation and scientific validation
-            will be connected to the backend pipeline.
+            {dataset?.backendDatasetId
+      ? "Aggregate dataset registered with backend structural validation. Source and clinical validation remain pending."
+      : "Local preview available. Backend registration requires compatible aggregate surveillance data."}
           </p>
 
         </div>
 
         <span className="integration-pending">
-          Backend pending
+          {dataset?.backendDatasetId ? "Dataset registered" : "Local preview"}
         </span>
 
       </article>
 
-    </section>
+    <BackendResults dataset={dataset} />
+<ResearchEvidence />
+</section>
   );
 }
