@@ -1,4 +1,4 @@
-﻿"""Automatic rule-based fallback for provider failures."""
+"""Automatic rule-based fallback for provider failures."""
 
 from threading import Lock
 from time import monotonic
@@ -154,6 +154,35 @@ class FallbackService:
 
             return self._run_fallback(
                 request
+            )
+
+        if category == "data_discovery":
+
+            if not self._is_blocked():
+
+                result = self.primary_service.answer(
+                    request
+                )
+
+                if not self._provider_failed(result):
+                    return result
+
+                self._activate_cooldown()
+
+            return AgentResponse(
+                status="not_ready",
+                answer=(
+                    "AMR data discovery is temporarily "
+                    "unavailable because the AI provider "
+                    "is unavailable. Please try again later."
+                ),
+                dataset_id=request.dataset_id,
+                risk_level="Unassessed",
+                limitations=[
+                    "Gemini is unavailable.",
+                    "No data discovery evidence was produced.",
+                    "No surveillance dataset was analyzed.",
+                ],
             )
 
         if category == "general_amr":
